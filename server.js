@@ -35,7 +35,7 @@ app.use(
       }
       callback(new Error("Not allowed by CORS"));
     },
-  })
+  }) 
 );
 
 // Contact form gets its own stricter rate limit to deter spam/abuse.
